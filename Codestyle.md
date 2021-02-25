@@ -1,7 +1,7 @@
 Welcome to the CodeStyle wiki!
 # PEP 8
 
-Indentation
+# Indentation
 Use 4 spaces per indentation level.
 ```python
 # Aligned with opening delimiter.
