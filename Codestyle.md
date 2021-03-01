@@ -15,9 +15,9 @@ my_list = [
 ]
 
 # Indentation of conditions
-if (this_is_one_thing and
-    	that_is_another_thing and 
-    	condition_3):
+if (this_is_one_thing 
+         and that_is_another_thing 
+         and condition_3):
     do_something()
     func()
     func2()
